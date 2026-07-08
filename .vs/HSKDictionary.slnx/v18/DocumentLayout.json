@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sava\\source\\repos\\HSKDictionary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69756E93-8DA5-9053-9AFE-6884AA471E31}|HSKDictionary\\HSKDictionary.csproj|c:\\users\\sava\\source\\repos\\hskdictionary\\hskdictionary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69756E93-8DA5-9053-9AFE-6884AA471E31}|HSKDictionary\\HSKDictionary.csproj|solutionrelative:hskdictionary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69756E93-8DA5-9053-9AFE-6884AA471E31}|HSKDictionary\\HSKDictionary.csproj|c:\\users\\sava\\source\\repos\\hskdictionary\\hskdictionary\\moduls\\worddictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69756E93-8DA5-9053-9AFE-6884AA471E31}|HSKDictionary\\HSKDictionary.csproj|solutionrelative:hskdictionary\\moduls\\worddictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69756E93-8DA5-9053-9AFE-6884AA471E31}|HSKDictionary\\HSKDictionary.csproj|c:\\users\\sava\\source\\repos\\hskdictionary\\hskdictionary\\moduls\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69756E93-8DA5-9053-9AFE-6884AA471E31}|HSKDictionary\\HSKDictionary.csproj|solutionrelative:hskdictionary\\moduls\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69756E93-8DA5-9053-9AFE-6884AA471E31}|HSKDictionary\\HSKDictionary.csproj|c:\\users\\sava\\source\\repos\\hskdictionary\\hskdictionary\\moduls\\dictionaryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69756E93-8DA5-9053-9AFE-6884AA471E31}|HSKDictionary\\HSKDictionary.csproj|solutionrelative:hskdictionary\\moduls\\dictionaryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 320,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 80,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DictionaryHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Sava\\source\\repos\\HSKDictionary\\HSKDictionary\\moduls\\DictionaryHelper.cs",
+              "RelativeDocumentMoniker": "HSKDictionary\\moduls\\DictionaryHelper.cs",
+              "ToolTip": "C:\\Users\\Sava\\source\\repos\\HSKDictionary\\HSKDictionary\\moduls\\DictionaryHelper.cs",
+              "RelativeToolTip": "HSKDictionary\\moduls\\DictionaryHelper.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T15:05:13.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WordDictionary.cs",
+              "DocumentMoniker": "C:\\Users\\Sava\\source\\repos\\HSKDictionary\\HSKDictionary\\moduls\\WordDictionary.cs",
+              "RelativeDocumentMoniker": "HSKDictionary\\moduls\\WordDictionary.cs",
+              "ToolTip": "C:\\Users\\Sava\\source\\repos\\HSKDictionary\\HSKDictionary\\moduls\\WordDictionary.cs",
+              "RelativeToolTip": "HSKDictionary\\moduls\\WordDictionary.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwF0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T08:12:58.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Word.cs",
+              "DocumentMoniker": "C:\\Users\\Sava\\source\\repos\\HSKDictionary\\HSKDictionary\\moduls\\Word.cs",
+              "RelativeDocumentMoniker": "HSKDictionary\\moduls\\Word.cs",
+              "ToolTip": "C:\\Users\\Sava\\source\\repos\\HSKDictionary\\HSKDictionary\\moduls\\Word.cs",
+              "RelativeToolTip": "HSKDictionary\\moduls\\Word.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T19:26:25.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sava\\source\\repos\\HSKDictionary\\HSKDictionary\\Program.cs",
+              "RelativeDocumentMoniker": "HSKDictionary\\Program.cs",
+              "ToolTip": "C:\\Users\\Sava\\source\\repos\\HSKDictionary\\HSKDictionary\\Program.cs",
+              "RelativeToolTip": "HSKDictionary\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T19:25:13.384Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
